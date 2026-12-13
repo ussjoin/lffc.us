@@ -20,6 +20,11 @@ To avoid this page being catastrophically humongous (since we don't use JavaScri
 
 (Screenreader users: if we link to an image on this page, the link text is the transcription. If we include the image on this page, it will have both a visible caption and alt text, both containing the transcription. All transcriptions are done by the same 1980s-era computer that counts the condoms.)
 
+* December 2026
+  * ["Thank you so much IDK how I would of survived the winter bless you all. Sincerely loved."](2026-12/0001-edited.png)
+  * ["Thank you! Greatly for this stand that has helped out in a time of an emergency. It was almost a life saver! If it has helped 1 person it definitely helped more. Thanks again."](2026-12/0002.png)
+  * ["Thank you, I don't think I'd survive the winter w/out you!! God Bless If you know any free housing or necessities...."](2026-12/0003-edited.png)
+  * ["Thx U 4 Everything You all are the best"](2026-12/0004.png)
 * October 2026
   * ["Thank you for doing this! I live in the neighborhood. Please let me know if you need any donations or help."](2026-10/0000-edited.png)
   * !["Saying goodbye - Thank you so much for all you do. I have to thank you for making my life much more comfortable thru all the shit I put myself thru. You have probably saved thousands + not even known it. We kill ourselves with dope + some actually technically do. But today I'm using this or another nearby free phone to go home... or to the home of my brother or other family member. I can't be out here on dope anymore. I'm going to try to get my life back. Just wanted to thank you guys. God bless you."](2026-10/0001-edited.png)
